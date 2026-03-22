@@ -113,7 +113,8 @@ In addition, this [code](https://github.com/ry/tensorflow-resnet) by Ryan Dahl h
 
 ### Papers
 
-- [Identity Matters in Deep Learning](https://arxiv.org/abs/1611.04231) considers identity parameterizations from a theoretical perspective and proofs that arbitrarily deep linear residual networks have no spurious local optima 
+- [Understand the Effectiveness of Shortcuts through the Lens of DCA (2024)](https://arxiv.org/abs/2412.09853), applies Difference-of-Convex optimization to show that DCA on vanilla networks recovers the same gradient as SGD on shortcut networks, revealing that skip connections implicitly exploit Hessian information rather than merely improving gradient flow
+- [Identity Matters in Deep Learning](https://arxiv.org/abs/1611.04231) considers identity parameterizations from a theoretical perspective and proofs that arbitrarily deep linear residual networks have no spurious local optima
 - [The Shattered Gradients Problem: If resnets are the answer, then what is the question?](https://arxiv.org/abs/1702.08591) argues that gradients of very deep networks resemble white noise (thus are harder to optimize). Resnets are more resistant to shattering (decaying sublinearly)
 - [Skip Connections as Effective Symmetry-Breaking](https://arxiv.org/pdf/1701.09175) hypothesizes that ResNets improve performance by breaking symmetries
 - [Highway and Residual Networks learn Unrolled Iterative Estimation](https://arxiv.org/abs/1612.07771), argues that instead of learning a new representation at each layer, the layers within a stage rather work as an iterative refinement of the same features.
